@@ -1,0 +1,589 @@
+2026-03-30 15:57:51,972 [INFO] ============================================================
+2026-03-30 15:57:51,972 [INFO]   Indicator-Based Directional Trading Bot
+2026-03-30 15:57:51,972 [INFO]   Mode: 🟢 DRY RUN (no real trades)
+2026-03-30 15:57:51,972 [INFO]   Coins: BTC, ETH, SOL
+2026-03-30 15:57:51,972 [INFO]   Timeframe: 5m
+2026-03-30 15:57:51,972 [INFO]   Max Trade: $100.0
+2026-03-30 15:57:51,972 [INFO]   Buy Threshold: 2.0 | Sell Threshold: -2.0
+2026-03-30 15:57:51,972 [INFO]   Exits: ATR x1.5 SL, 2.0:1 R:R (fee-aware, dynamic per trade)
+2026-03-30 15:57:51,972 [INFO] ============================================================
+2026-03-30 15:57:51,972 [INFO]   Indicators: RSI, MACD, Stochastic, EMA, OBV, VWAP, ATR
+2026-03-30 15:57:51,972 [INFO] ============================================================
+2026-03-30 15:57:51,977 [INFO] Loading markets for binance...
+2026-03-30 15:57:52,373 [INFO] ✓ binance: 618 markets loaded
+2026-03-30 15:57:52,376 [INFO] Loading markets for kraken...
+2026-03-30 15:57:53,781 [INFO] ✓ kraken: 1502 markets loaded
+2026-03-30 15:57:53,781 [INFO] Skipping coinbaseexchange (disabled)
+2026-03-30 15:57:53,781 [INFO] Skipping gemini (disabled)
+2026-03-30 15:57:53,781 [INFO]   BTC → binance: BTC/USDT, kraken: BTC/USDT
+2026-03-30 15:57:53,781 [INFO]   ETH → binance: ETH/USDT, kraken: ETH/USDT
+2026-03-30 15:57:53,781 [INFO]   SOL → binance: SOL/USDT, kraken: SOL/USDT
+2026-03-30 15:57:53,781 [INFO] 
+🚀 Starting continuous scan every 15s... Press Ctrl+C to stop.
+
+2026-03-30 15:57:56,310 [INFO] 🔍 BTC on binance @ $66,525.64 | Score: +0.78 | WARMUP (3 scans left before trading)
+2026-03-30 15:57:56,310 [INFO] 🔍 BTC on kraken @ $66,548.20 | Score: -0.10 | WARMUP (3 scans left before trading)
+2026-03-30 15:57:58,758 [INFO] 🔍 ETH on binance @ $2,026.63 | Score: -0.68 | WARMUP (3 scans left before trading)
+2026-03-30 15:57:58,759 [INFO] 🔍 ETH on kraken @ $2,024.62 | Score: -0.80 | WARMUP (3 scans left before trading)
+2026-03-30 15:58:01,198 [INFO] 🔍 SOL on binance @ $82.46 | Score: -0.87 | WARMUP (3 scans left before trading)
+2026-03-30 15:58:01,198 [INFO] 🔍 SOL on kraken @ $82.46 | Score: -0.93 | WARMUP (3 scans left before trading)
+2026-03-30 15:58:18,667 [INFO] 🔍 BTC on binance @ $66,480.87 | Score: +0.56 | WARMUP (2 scans left before trading)
+2026-03-30 15:58:18,667 [INFO] 🔍 BTC on kraken @ $66,541.50 | Score: -0.14 | WARMUP (2 scans left before trading)
+2026-03-30 15:58:21,015 [INFO] 🔍 ETH on binance @ $2,026.63 | Score: -0.68 | WARMUP (2 scans left before trading)
+2026-03-30 15:58:21,015 [INFO] 🔍 ETH on kraken @ $2,022.59 | Score: -0.94 | WARMUP (2 scans left before trading)
+2026-03-30 15:58:23,443 [INFO] 🔍 SOL on binance @ $82.46 | Score: -0.87 | WARMUP (2 scans left before trading)
+2026-03-30 15:58:23,443 [INFO] 🔍 SOL on kraken @ $82.45 | Score: -0.95 | WARMUP (2 scans left before trading)
+2026-03-30 15:58:41,008 [INFO] 🔍 BTC on binance @ $66,480.87 | Score: +0.56 | WARMUP (1 scans left before trading)
+2026-03-30 15:58:41,008 [INFO] 🔍 BTC on kraken @ $66,490.40 | Score: -0.38 | WARMUP (1 scans left before trading)
+2026-03-30 15:58:43,452 [INFO] 🔍 ETH on binance @ $2,026.63 | Score: -0.68 | WARMUP (1 scans left before trading)
+2026-03-30 15:58:43,452 [INFO] 🔍 ETH on kraken @ $2,022.93 | Score: -0.92 | WARMUP (1 scans left before trading)
+2026-03-30 15:58:45,959 [INFO] 🔍 SOL on binance @ $82.38 | Score: -1.00 | WARMUP (1 scans left before trading)
+2026-03-30 15:58:45,959 [INFO] 🔍 SOL on kraken @ $82.45 | Score: -0.95 | WARMUP (1 scans left before trading)
+2026-03-30 15:59:04,534 [INFO] 👀 BTC on binance @ $66,480.87 | Score: +0.56 (leaning bullish) | RSI:44 MACD:+0.7 Stoch:47 EMA:-0.6 OBV:confirmed_up VWAP:-0.4
+2026-03-30 15:59:04,534 [INFO] 👀 BTC on kraken @ $66,490.40 | Score: -0.38 (leaning bearish) | RSI:43 MACD:+0.6 Stoch:47 EMA:-0.7 OBV:bearish_div VWAP:-0.4
+2026-03-30 15:59:06,999 [INFO] 👀 ETH on binance @ $2,026.63 | Score: -0.68 (leaning bearish) | RSI:45 MACD:+0.9 Stoch:60 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 15:59:06,999 [INFO] 👀 ETH on kraken @ $2,022.93 | Score: -0.92 (leaning bearish) | RSI:40 MACD:+0.7 Stoch:57 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 15:59:09,436 [INFO] 👀 SOL on binance @ $82.38 | Score: -1.00 (leaning bearish) | RSI:38 MACD:+0.7 Stoch:53 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 15:59:09,436 [INFO] 👀 SOL on kraken @ $82.40 | Score: -1.03 (leaning bearish) | RSI:36 MACD:+0.7 Stoch:57 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 15:59:26,900 [INFO] 👀 BTC on binance @ $66,489.00 | Score: +0.60 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:47 EMA:-0.6 OBV:confirmed_up VWAP:-0.4
+2026-03-30 15:59:26,900 [INFO] 👀 BTC on kraken @ $66,511.90 | Score: -0.28 (leaning bearish) | RSI:44 MACD:+0.7 Stoch:48 EMA:-0.6 OBV:bearish_div VWAP:-0.4
+2026-03-30 15:59:29,287 [INFO] 👀 ETH on binance @ $2,026.63 | Score: -0.68 (leaning bearish) | RSI:45 MACD:+0.9 Stoch:60 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 15:59:29,287 [INFO] 👀 ETH on kraken @ $2,023.17 | Score: -0.90 (leaning bearish) | RSI:40 MACD:+0.8 Stoch:57 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 15:59:31,827 [INFO] 👀 SOL on binance @ $82.38 | Score: -1.00 (leaning bearish) | RSI:38 MACD:+0.7 Stoch:53 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 15:59:31,827 [INFO] 👀 SOL on kraken @ $82.38 | Score: -0.56 (leaning bearish) | RSI:36 MACD:+0.7 Stoch:57 EMA:-1.0 OBV:bearish_div VWAP:+0.5
+2026-03-30 15:59:49,291 [INFO] 👀 BTC on binance @ $66,489.00 | Score: +0.60 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:47 EMA:-0.6 OBV:confirmed_up VWAP:-0.4
+2026-03-30 15:59:49,291 [INFO] 👀 BTC on kraken @ $66,511.90 | Score: -0.28 (leaning bearish) | RSI:44 MACD:+0.7 Stoch:48 EMA:-0.6 OBV:bearish_div VWAP:-0.4
+2026-03-30 15:59:51,815 [INFO] 👀 ETH on binance @ $2,026.63 | Score: -0.68 (leaning bearish) | RSI:45 MACD:+0.9 Stoch:60 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 15:59:51,815 [INFO] 👀 ETH on kraken @ $2,023.84 | Score: -0.86 (leaning bearish) | RSI:41 MACD:+0.8 Stoch:58 EMA:-1.0 OBV:bearish_div VWAP:-0.4
+2026-03-30 15:59:54,273 [INFO] 👀 SOL on binance @ $82.38 | Score: -1.00 (leaning bearish) | RSI:38 MACD:+0.7 Stoch:53 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 15:59:54,273 [INFO] 👀 SOL on kraken @ $82.39 | Score: -1.05 (leaning bearish) | RSI:36 MACD:+0.7 Stoch:57 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 16:00:12,050 [INFO] 👀 BTC on binance @ $66,489.00 | Score: +0.86 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:47 EMA:-0.5 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:00:12,050 [INFO] 👀 BTC on kraken @ $66,550.20 | Score: +0.89 (leaning bullish) | RSI:46 MACD:+0.7 Stoch:49 EMA:-0.5 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:00:14,408 [INFO] 👀 ETH on binance @ $2,026.63 | Score: -0.20 (leaning bearish) | RSI:45 MACD:+0.9 Stoch:60 EMA:-0.8 OBV:bearish_div VWAP:-0.5
+2026-03-30 16:00:14,408 [INFO] 👀 ETH on kraken @ $2,023.84 | Score: -0.69 (leaning bearish) | RSI:41 MACD:+0.8 Stoch:58 EMA:-1.0 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:00:16,969 [INFO] 👀 SOL on binance @ $82.38 | Score: -0.85 (leaning bearish) | RSI:38 MACD:+0.8 Stoch:53 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 16:00:16,969 [INFO] 👀 SOL on kraken @ $82.39 | Score: -0.45 (leaning bearish) | RSI:36 MACD:+0.7 Stoch:57 EMA:-1.0 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:00:34,538 [INFO] 👀 BTC on binance @ $66,551.97 | Score: +1.16 (leaning bullish) | RSI:48 MACD:+0.8 Stoch:49 EMA:-0.4 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:00:34,538 [INFO] 👀 BTC on kraken @ $66,572.10 | Score: +0.27 (leaning bullish) | RSI:48 MACD:+0.8 Stoch:50 EMA:-0.5 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:00:36,991 [INFO] 👀 ETH on binance @ $2,026.63 | Score: -0.20 (leaning bearish) | RSI:45 MACD:+0.9 Stoch:60 EMA:-0.8 OBV:bearish_div VWAP:-0.5
+2026-03-30 16:00:36,992 [INFO] 👀 ETH on kraken @ $2,023.84 | Score: -0.69 (leaning bearish) | RSI:41 MACD:+0.8 Stoch:58 EMA:-1.0 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:00:39,462 [INFO] 👀 SOL on binance @ $82.38 | Score: -0.85 (leaning bearish) | RSI:38 MACD:+0.8 Stoch:53 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 16:00:39,462 [INFO] 👀 SOL on kraken @ $82.39 | Score: -0.45 (leaning bearish) | RSI:36 MACD:+0.7 Stoch:57 EMA:-1.0 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:00:57,032 [INFO] 👀 BTC on binance @ $66,551.97 | Score: +1.16 (leaning bullish) | RSI:48 MACD:+0.8 Stoch:49 EMA:-0.4 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:00:57,032 [INFO] 👀 BTC on kraken @ $66,550.50 | Score: +0.16 (leaning bullish) | RSI:46 MACD:+0.7 Stoch:49 EMA:-0.5 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:00:59,412 [INFO] 👀 ETH on binance @ $2,024.36 | Score: -0.03 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:58 EMA:-0.9 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:00:59,412 [INFO] 👀 ETH on kraken @ $2,023.84 | Score: -0.69 (leaning bearish) | RSI:41 MACD:+0.8 Stoch:58 EMA:-1.0 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:01:01,769 [INFO] 👀 SOL on binance @ $82.38 | Score: -0.85 (leaning bearish) | RSI:38 MACD:+0.8 Stoch:53 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 16:01:01,769 [INFO] 👀 SOL on kraken @ $82.39 | Score: -0.45 (leaning bearish) | RSI:36 MACD:+0.7 Stoch:57 EMA:-1.0 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:01:19,858 [INFO] 👀 BTC on binance @ $66,551.97 | Score: +1.16 (leaning bullish) | RSI:48 MACD:+0.8 Stoch:49 EMA:-0.4 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:01:19,858 [INFO] 👀 BTC on kraken @ $66,550.50 | Score: +0.16 (leaning bullish) | RSI:46 MACD:+0.7 Stoch:49 EMA:-0.5 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:01:22,352 [INFO] 👀 ETH on binance @ $2,024.36 | Score: -0.03 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:58 EMA:-0.9 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:01:22,352 [INFO] 👀 ETH on kraken @ $2,023.84 | Score: -0.69 (leaning bearish) | RSI:41 MACD:+0.8 Stoch:58 EMA:-1.0 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:01:24,879 [INFO] 👀 SOL on binance @ $82.38 | Score: -0.85 (leaning bearish) | RSI:38 MACD:+0.8 Stoch:53 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 16:01:24,879 [INFO] 👀 SOL on kraken @ $82.41 | Score: -0.13 (leaning bearish) | RSI:37 MACD:+0.8 Stoch:58 EMA:-1.0 OBV:confirmed_up VWAP:-0.5
+2026-03-30 16:01:42,515 [INFO] 👀 BTC on binance @ $66,551.97 | Score: +1.16 (leaning bullish) | RSI:48 MACD:+0.8 Stoch:49 EMA:-0.4 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:01:42,515 [INFO] 👀 BTC on kraken @ $66,550.50 | Score: +0.16 (leaning bullish) | RSI:46 MACD:+0.7 Stoch:49 EMA:-0.5 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:01:44,876 [INFO] 👀 ETH on binance @ $2,024.36 | Score: -0.03 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:58 EMA:-0.9 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:01:44,876 [INFO] 👀 ETH on kraken @ $2,025.60 | Score: -0.41 (leaning bearish) | RSI:44 MACD:+0.9 Stoch:59 EMA:-0.9 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:01:47,240 [INFO] 👀 SOL on binance @ $82.38 | Score: -0.85 (leaning bearish) | RSI:38 MACD:+0.8 Stoch:53 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 16:01:47,240 [INFO] 👀 SOL on kraken @ $82.49 | Score: -0.79 (leaning bearish) | RSI:41 MACD:+0.8 Stoch:59 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 16:02:05,108 [INFO] 👀 BTC on binance @ $66,551.97 | Score: +1.16 (leaning bullish) | RSI:48 MACD:+0.8 Stoch:49 EMA:-0.4 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:02:05,108 [INFO] 👀 BTC on kraken @ $66,550.50 | Score: +0.16 (leaning bullish) | RSI:46 MACD:+0.7 Stoch:49 EMA:-0.5 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:02:07,546 [INFO] 👀 ETH on binance @ $2,024.36 | Score: -0.03 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:58 EMA:-0.9 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:02:07,546 [INFO] 👀 ETH on kraken @ $2,025.57 | Score: -0.42 (leaning bearish) | RSI:44 MACD:+0.9 Stoch:59 EMA:-0.9 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:02:10,187 [INFO] 👀 SOL on binance @ $82.38 | Score: -0.85 (leaning bearish) | RSI:38 MACD:+0.8 Stoch:53 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 16:02:10,188 [INFO] 👀 SOL on kraken @ $82.49 | Score: -0.79 (leaning bearish) | RSI:41 MACD:+0.8 Stoch:59 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 16:02:27,828 [INFO] 👀 BTC on binance @ $66,597.43 | Score: +1.38 (leaning bullish) | RSI:51 MACD:+0.8 Stoch:51 EMA:-0.4 OBV:confirmed_up VWAP:-0.3
+2026-03-30 16:02:27,828 [INFO] 👀 BTC on kraken @ $66,599.70 | Score: +0.40 (leaning bullish) | RSI:49 MACD:+0.8 Stoch:51 EMA:-0.4 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:02:30,289 [INFO] 👀 ETH on binance @ $2,024.36 | Score: -0.03 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:58 EMA:-0.9 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:02:30,289 [INFO] 👀 ETH on kraken @ $2,025.55 | Score: -0.42 (leaning bearish) | RSI:44 MACD:+0.9 Stoch:59 EMA:-0.9 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:02:32,748 [INFO] 👀 SOL on binance @ $82.38 | Score: -0.85 (leaning bearish) | RSI:38 MACD:+0.8 Stoch:53 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 16:02:32,748 [INFO] 👀 SOL on kraken @ $82.49 | Score: -0.79 (leaning bearish) | RSI:41 MACD:+0.8 Stoch:59 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 16:02:50,354 [INFO] 👀 BTC on binance @ $66,597.43 | Score: +1.38 (leaning bullish) | RSI:51 MACD:+0.8 Stoch:51 EMA:-0.4 OBV:confirmed_up VWAP:-0.3
+2026-03-30 16:02:50,354 [INFO] 👀 BTC on kraken @ $66,583.80 | Score: +0.32 (leaning bullish) | RSI:48 MACD:+0.8 Stoch:50 EMA:-0.4 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:02:52,804 [INFO] 👀 ETH on binance @ $2,024.36 | Score: -0.03 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:58 EMA:-0.9 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:02:52,804 [INFO] 👀 ETH on kraken @ $2,025.55 | Score: -0.42 (leaning bearish) | RSI:44 MACD:+0.9 Stoch:59 EMA:-0.9 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:02:55,497 [INFO] 👀 SOL on binance @ $82.38 | Score: -0.85 (leaning bearish) | RSI:38 MACD:+0.8 Stoch:53 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 16:02:55,497 [INFO] 👀 SOL on kraken @ $82.49 | Score: -0.79 (leaning bearish) | RSI:41 MACD:+0.8 Stoch:59 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 16:03:13,044 [INFO] 👀 BTC on binance @ $66,597.43 | Score: +1.38 (leaning bullish) | RSI:51 MACD:+0.8 Stoch:51 EMA:-0.4 OBV:confirmed_up VWAP:-0.3
+2026-03-30 16:03:13,044 [INFO] 👀 BTC on kraken @ $66,583.80 | Score: +0.32 (leaning bullish) | RSI:48 MACD:+0.8 Stoch:50 EMA:-0.4 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:03:15,488 [INFO] 👀 ETH on binance @ $2,024.36 | Score: -0.03 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:58 EMA:-0.9 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:03:15,488 [INFO] 👀 ETH on kraken @ $2,025.55 | Score: -0.42 (leaning bearish) | RSI:44 MACD:+0.9 Stoch:59 EMA:-0.9 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:03:17,940 [INFO] 👀 SOL on binance @ $82.38 | Score: -0.85 (leaning bearish) | RSI:38 MACD:+0.8 Stoch:53 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 16:03:17,940 [INFO] 👀 SOL on kraken @ $82.49 | Score: -0.79 (leaning bearish) | RSI:41 MACD:+0.8 Stoch:59 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 16:03:35,530 [INFO] 👀 BTC on binance @ $66,597.43 | Score: +1.38 (leaning bullish) | RSI:51 MACD:+0.8 Stoch:51 EMA:-0.4 OBV:confirmed_up VWAP:-0.3
+2026-03-30 16:03:35,530 [INFO] 👀 BTC on kraken @ $66,583.80 | Score: +0.32 (leaning bullish) | RSI:48 MACD:+0.8 Stoch:50 EMA:-0.4 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:03:37,978 [INFO] 👀 ETH on binance @ $2,024.36 | Score: -0.03 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:58 EMA:-0.9 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:03:37,978 [INFO] 👀 ETH on kraken @ $2,024.73 | Score: -0.55 (leaning bearish) | RSI:42 MACD:+0.9 Stoch:58 EMA:-0.9 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:03:40,446 [INFO] 👀 SOL on binance @ $82.38 | Score: -0.85 (leaning bearish) | RSI:38 MACD:+0.8 Stoch:53 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 16:03:40,446 [INFO] 👀 SOL on kraken @ $82.49 | Score: -0.79 (leaning bearish) | RSI:41 MACD:+0.8 Stoch:59 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 16:03:58,018 [INFO] 👀 BTC on binance @ $66,597.43 | Score: +1.38 (leaning bullish) | RSI:51 MACD:+0.8 Stoch:51 EMA:-0.4 OBV:confirmed_up VWAP:-0.3
+2026-03-30 16:03:58,019 [INFO] 👀 BTC on kraken @ $66,583.80 | Score: +0.32 (leaning bullish) | RSI:48 MACD:+0.8 Stoch:50 EMA:-0.4 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:04:00,509 [INFO] 👀 ETH on binance @ $2,024.82 | Score: +0.03 (leaning bullish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.9 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:04:00,509 [INFO] 👀 ETH on kraken @ $2,024.73 | Score: -0.55 (leaning bearish) | RSI:42 MACD:+0.9 Stoch:58 EMA:-0.9 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:04:02,973 [INFO] 👀 SOL on binance @ $82.38 | Score: -0.85 (leaning bearish) | RSI:38 MACD:+0.8 Stoch:53 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 16:04:02,973 [INFO] 👀 SOL on kraken @ $82.49 | Score: -0.79 (leaning bearish) | RSI:41 MACD:+0.8 Stoch:59 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 16:04:20,570 [INFO] 👀 BTC on binance @ $66,597.43 | Score: +1.38 (leaning bullish) | RSI:51 MACD:+0.8 Stoch:51 EMA:-0.4 OBV:confirmed_up VWAP:-0.3
+2026-03-30 16:04:20,570 [INFO] 👀 BTC on kraken @ $66,583.80 | Score: +0.32 (leaning bullish) | RSI:48 MACD:+0.8 Stoch:50 EMA:-0.4 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:04:23,020 [INFO] 👀 ETH on binance @ $2,024.82 | Score: +0.03 (leaning bullish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.9 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:04:23,021 [INFO] 👀 ETH on kraken @ $2,024.41 | Score: -0.60 (leaning bearish) | RSI:42 MACD:+0.9 Stoch:58 EMA:-0.9 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:04:25,508 [INFO] 👀 SOL on binance @ $82.38 | Score: -0.85 (leaning bearish) | RSI:38 MACD:+0.8 Stoch:53 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 16:04:25,509 [INFO] 👀 SOL on kraken @ $82.49 | Score: -0.79 (leaning bearish) | RSI:41 MACD:+0.8 Stoch:59 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 16:04:43,116 [INFO] 👀 BTC on binance @ $66,547.75 | Score: +1.14 (leaning bullish) | RSI:48 MACD:+0.8 Stoch:49 EMA:-0.4 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:04:43,116 [INFO] 👀 BTC on kraken @ $66,550.50 | Score: +0.16 (leaning bullish) | RSI:46 MACD:+0.7 Stoch:49 EMA:-0.5 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:04:45,562 [INFO] 👀 ETH on binance @ $2,024.82 | Score: +0.03 (leaning bullish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.9 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:04:45,562 [INFO] 👀 ETH on kraken @ $2,024.41 | Score: -0.60 (leaning bearish) | RSI:42 MACD:+0.9 Stoch:58 EMA:-0.9 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:04:48,016 [INFO] 👀 SOL on binance @ $82.48 | Score: -0.69 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:55 EMA:-1.0 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:04:48,016 [INFO] 👀 SOL on kraken @ $82.49 | Score: -0.79 (leaning bearish) | RSI:41 MACD:+0.8 Stoch:59 EMA:-1.0 OBV:bearish_div VWAP:-0.5
+2026-03-30 16:05:05,779 [INFO] 👀 BTC on binance @ $66,547.75 | Score: +1.40 (leaning bullish) | RSI:48 MACD:+0.8 Stoch:49 EMA:-0.3 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:05:05,780 [INFO] 👀 BTC on kraken @ $66,565.20 | Score: +1.26 (leaning bullish) | RSI:47 MACD:+0.8 Stoch:49 EMA:-0.4 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:05:08,139 [INFO] 👀 ETH on binance @ $2,024.82 | Score: -0.49 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.8 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:05:08,139 [INFO] 👀 ETH on kraken @ $2,024.07 | Score: -1.16 (leaning bearish) | RSI:41 MACD:+0.9 Stoch:58 EMA:-0.8 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:05:10,587 [INFO] 👀 SOL on binance @ $82.48 | Score: -0.31 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:55 EMA:-0.9 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:05:10,587 [INFO] 👀 SOL on kraken @ $82.49 | Score: -0.34 (leaning bearish) | RSI:42 MACD:+0.9 Stoch:59 EMA:-0.8 OBV:bearish_div VWAP:-0.5
+2026-03-30 16:05:10,587 [INFO] 📊 Scan #20 | Open positions: 0 | Trades: 0 (W:0 L:0) | P&L: $+0.00
+2026-03-30 16:05:28,162 [INFO] 👀 BTC on binance @ $66,645.58 | Score: +1.86 (leaning bullish) | RSI:53 MACD:+0.9 Stoch:52 EMA:-0.2 OBV:confirmed_up VWAP:-0.3
+2026-03-30 16:05:28,162 [INFO] 👀 BTC on kraken @ $66,624.70 | Score: +0.76 (leaning bullish) | RSI:51 MACD:+0.8 Stoch:51 EMA:-0.3 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:05:30,624 [INFO] 👀 ETH on binance @ $2,024.82 | Score: -0.49 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.8 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:05:30,624 [INFO] 👀 ETH on kraken @ $2,026.47 | Score: +0.02 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:60 EMA:-0.7 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:05:33,066 [INFO] 👀 SOL on binance @ $82.57 | Score: +0.04 (leaning bullish) | RSI:47 MACD:+1.0 Stoch:57 EMA:-0.8 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:05:33,066 [INFO] 👀 SOL on kraken @ $82.62 | Score: +0.09 (leaning bullish) | RSI:47 MACD:+1.0 Stoch:61 EMA:-0.7 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:05:50,565 [INFO] 👀 BTC on binance @ $66,645.58 | Score: +1.86 (leaning bullish) | RSI:53 MACD:+0.9 Stoch:52 EMA:-0.2 OBV:confirmed_up VWAP:-0.3
+2026-03-30 16:05:50,565 [INFO] 👀 BTC on kraken @ $66,612.80 | Score: +0.70 (leaning bullish) | RSI:50 MACD:+0.8 Stoch:51 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:05:53,017 [INFO] 👀 ETH on binance @ $2,024.82 | Score: -0.49 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.8 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:05:53,017 [INFO] 👀 ETH on kraken @ $2,026.47 | Score: +0.02 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:60 EMA:-0.7 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:05:55,494 [INFO] 👀 SOL on binance @ $82.57 | Score: +0.04 (leaning bullish) | RSI:47 MACD:+1.0 Stoch:57 EMA:-0.8 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:05:55,494 [INFO] 👀 SOL on kraken @ $82.62 | Score: +0.12 (leaning bullish) | RSI:47 MACD:+1.0 Stoch:61 EMA:-0.7 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:06:13,104 [INFO] 👀 BTC on binance @ $66,645.58 | Score: +1.86 (leaning bullish) | RSI:53 MACD:+0.9 Stoch:52 EMA:-0.2 OBV:confirmed_up VWAP:-0.3
+2026-03-30 16:06:13,105 [INFO] 👀 BTC on kraken @ $66,635.20 | Score: +0.81 (leaning bullish) | RSI:52 MACD:+0.8 Stoch:52 EMA:-0.3 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:06:15,470 [INFO] 👀 ETH on binance @ $2,024.82 | Score: -0.49 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.8 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:06:15,470 [INFO] 👀 ETH on kraken @ $2,026.47 | Score: +0.02 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:60 EMA:-0.7 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:06:17,910 [INFO] 👀 SOL on binance @ $82.57 | Score: +0.04 (leaning bullish) | RSI:47 MACD:+1.0 Stoch:57 EMA:-0.8 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:06:17,911 [INFO] 👀 SOL on kraken @ $82.62 | Score: +0.09 (leaning bullish) | RSI:47 MACD:+1.0 Stoch:61 EMA:-0.7 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:06:35,593 [INFO] 👀 BTC on binance @ $66,645.58 | Score: +1.86 (leaning bullish) | RSI:53 MACD:+0.9 Stoch:52 EMA:-0.2 OBV:confirmed_up VWAP:-0.3
+2026-03-30 16:06:35,593 [INFO] 👀 BTC on kraken @ $66,637.10 | Score: +0.82 (leaning bullish) | RSI:52 MACD:+0.8 Stoch:52 EMA:-0.3 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:06:37,946 [INFO] 👀 ETH on binance @ $2,024.82 | Score: -0.49 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.8 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:06:37,946 [INFO] 👀 ETH on kraken @ $2,026.47 | Score: +0.02 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:60 EMA:-0.7 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:06:40,402 [INFO] 👀 SOL on binance @ $82.57 | Score: +0.04 (leaning bullish) | RSI:47 MACD:+1.0 Stoch:57 EMA:-0.8 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:06:40,403 [INFO] 👀 SOL on kraken @ $82.69 | Score: +0.29 (leaning bullish) | RSI:50 MACD:+1.0 Stoch:62 EMA:-0.6 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:06:58,006 [INFO] 👀 BTC on binance @ $66,660.06 | Score: +1.93 (leaning bullish) | RSI:54 MACD:+0.9 Stoch:53 EMA:-0.2 OBV:confirmed_up VWAP:-0.3
+2026-03-30 16:06:58,007 [INFO] 👀 BTC on kraken @ $66,686.60 | Score: +1.06 (leaning bullish) | RSI:54 MACD:+0.9 Stoch:53 EMA:-0.2 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:07:00,361 [INFO] 👀 ETH on binance @ $2,024.82 | Score: -0.49 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.8 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:07:00,361 [INFO] 👀 ETH on kraken @ $2,027.87 | Score: +0.24 (leaning bullish) | RSI:48 MACD:+1.0 Stoch:61 EMA:-0.7 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:07:02,892 [INFO] 👀 SOL on binance @ $82.57 | Score: +0.04 (leaning bullish) | RSI:47 MACD:+1.0 Stoch:57 EMA:-0.8 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:07:02,892 [INFO] 👀 SOL on kraken @ $82.79 | Score: +0.53 (leaning bullish) | RSI:53 MACD:+1.0 Stoch:64 EMA:-0.5 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:07:20,630 [INFO] 👀 BTC on binance @ $66,660.06 | Score: +1.93 (leaning bullish) | RSI:54 MACD:+0.9 Stoch:53 EMA:-0.2 OBV:confirmed_up VWAP:-0.3
+2026-03-30 16:07:20,630 [INFO] 👀 BTC on kraken @ $66,661.30 | Score: +0.93 (leaning bullish) | RSI:53 MACD:+0.9 Stoch:53 EMA:-0.2 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:07:22,988 [INFO] 👀 ETH on binance @ $2,024.82 | Score: -0.49 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.8 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:07:22,988 [INFO] 👀 ETH on kraken @ $2,027.87 | Score: +0.24 (leaning bullish) | RSI:48 MACD:+1.0 Stoch:61 EMA:-0.7 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:07:25,449 [INFO] 👀 SOL on binance @ $82.57 | Score: +0.04 (leaning bullish) | RSI:47 MACD:+1.0 Stoch:57 EMA:-0.8 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:07:25,449 [INFO] 👀 SOL on kraken @ $82.79 | Score: +0.53 (leaning bullish) | RSI:53 MACD:+1.0 Stoch:64 EMA:-0.5 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:07:42,931 [INFO] 👀 BTC on binance @ $66,660.06 | Score: +1.93 (leaning bullish) | RSI:54 MACD:+0.9 Stoch:53 EMA:-0.2 OBV:confirmed_up VWAP:-0.3
+2026-03-30 16:07:42,931 [INFO] 👀 BTC on kraken @ $66,661.30 | Score: +0.93 (leaning bullish) | RSI:53 MACD:+0.9 Stoch:53 EMA:-0.2 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:07:45,362 [INFO] 👀 ETH on binance @ $2,024.82 | Score: -0.49 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.8 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:07:45,362 [INFO] 👀 ETH on kraken @ $2,027.87 | Score: +0.24 (leaning bullish) | RSI:48 MACD:+1.0 Stoch:61 EMA:-0.7 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:07:47,816 [INFO] 👀 SOL on binance @ $82.57 | Score: +0.04 (leaning bullish) | RSI:47 MACD:+1.0 Stoch:57 EMA:-0.8 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:07:47,816 [INFO] 👀 SOL on kraken @ $82.67 | Score: +0.25 (leaning bullish) | RSI:49 MACD:+1.0 Stoch:62 EMA:-0.6 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:08:05,399 [INFO] 👀 BTC on binance @ $66,627.63 | Score: +1.78 (leaning bullish) | RSI:52 MACD:+0.9 Stoch:52 EMA:-0.2 OBV:confirmed_up VWAP:-0.3
+2026-03-30 16:08:05,402 [INFO] 👀 BTC on kraken @ $66,607.90 | Score: +0.68 (leaning bullish) | RSI:50 MACD:+0.8 Stoch:51 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:08:07,852 [INFO] 👀 ETH on binance @ $2,024.82 | Score: -0.49 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.8 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:08:07,852 [INFO] 👀 ETH on kraken @ $2,025.62 | Score: -0.11 (leaning bearish) | RSI:44 MACD:+0.9 Stoch:59 EMA:-0.8 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:08:10,796 [INFO] 👀 SOL on binance @ $82.57 | Score: +0.04 (leaning bullish) | RSI:47 MACD:+1.0 Stoch:57 EMA:-0.8 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:08:10,796 [INFO] 👀 SOL on kraken @ $82.67 | Score: +0.25 (leaning bullish) | RSI:49 MACD:+1.0 Stoch:62 EMA:-0.6 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:08:28,452 [INFO] 👀 BTC on binance @ $66,627.63 | Score: +1.78 (leaning bullish) | RSI:52 MACD:+0.9 Stoch:52 EMA:-0.2 OBV:confirmed_up VWAP:-0.3
+2026-03-30 16:08:28,452 [INFO] 👀 BTC on kraken @ $66,624.00 | Score: +0.76 (leaning bullish) | RSI:51 MACD:+0.8 Stoch:51 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:08:30,987 [INFO] 👀 ETH on binance @ $2,024.82 | Score: -0.49 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.8 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:08:30,987 [INFO] 👀 ETH on kraken @ $2,024.86 | Score: -0.89 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.8 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:08:33,532 [INFO] 👀 SOL on binance @ $82.66 | Score: +0.25 (leaning bullish) | RSI:50 MACD:+1.0 Stoch:58 EMA:-0.7 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:08:33,532 [INFO] 👀 SOL on kraken @ $82.67 | Score: +0.25 (leaning bullish) | RSI:49 MACD:+1.0 Stoch:62 EMA:-0.6 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:08:51,020 [INFO] 👀 BTC on binance @ $66,627.63 | Score: +1.78 (leaning bullish) | RSI:52 MACD:+0.9 Stoch:52 EMA:-0.2 OBV:confirmed_up VWAP:-0.3
+2026-03-30 16:08:51,020 [INFO] 👀 BTC on kraken @ $66,624.00 | Score: +0.76 (leaning bullish) | RSI:51 MACD:+0.8 Stoch:51 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:08:53,381 [INFO] 👀 ETH on binance @ $2,024.82 | Score: -0.49 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.8 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:08:53,381 [INFO] 👀 ETH on kraken @ $2,024.99 | Score: -0.87 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.8 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:08:55,846 [INFO] 👀 SOL on binance @ $82.63 | Score: +0.18 (leaning bullish) | RSI:49 MACD:+1.0 Stoch:58 EMA:-0.7 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:08:55,846 [INFO] 👀 SOL on kraken @ $82.68 | Score: +0.47 (leaning bullish) | RSI:49 MACD:+1.0 Stoch:62 EMA:-0.6 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:09:13,359 [INFO] 👀 BTC on binance @ $66,627.63 | Score: +1.78 (leaning bullish) | RSI:52 MACD:+0.9 Stoch:52 EMA:-0.2 OBV:confirmed_up VWAP:-0.3
+2026-03-30 16:09:13,359 [INFO] 👀 BTC on kraken @ $66,624.00 | Score: +0.76 (leaning bullish) | RSI:51 MACD:+0.8 Stoch:51 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:09:15,797 [INFO] 👀 ETH on binance @ $2,024.82 | Score: -0.49 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.8 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:09:15,798 [INFO] 👀 ETH on kraken @ $2,024.80 | Score: -0.90 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.8 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:09:18,247 [INFO] 👀 SOL on binance @ $82.63 | Score: +0.18 (leaning bullish) | RSI:49 MACD:+1.0 Stoch:58 EMA:-0.7 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:09:18,248 [INFO] 👀 SOL on kraken @ $82.67 | Score: +0.45 (leaning bullish) | RSI:49 MACD:+1.0 Stoch:62 EMA:-0.6 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:09:35,822 [INFO] 👀 BTC on binance @ $66,652.86 | Score: +1.90 (leaning bullish) | RSI:53 MACD:+0.9 Stoch:52 EMA:-0.2 OBV:confirmed_up VWAP:-0.3
+2026-03-30 16:09:35,822 [INFO] 👀 BTC on kraken @ $66,627.60 | Score: +0.77 (leaning bullish) | RSI:51 MACD:+0.8 Stoch:51 EMA:-0.3 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:09:38,175 [INFO] 👀 ETH on binance @ $2,024.82 | Score: -0.49 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.8 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:09:38,175 [INFO] 👀 ETH on kraken @ $2,026.02 | Score: -0.05 (leaning bearish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.7 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:09:40,672 [INFO] 👀 SOL on binance @ $82.70 | Score: +0.35 (leaning bullish) | RSI:51 MACD:+1.0 Stoch:59 EMA:-0.6 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:09:40,672 [INFO] 👀 SOL on kraken @ $82.70 | Score: +0.53 (leaning bullish) | RSI:50 MACD:+1.0 Stoch:63 EMA:-0.6 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:09:58,246 [INFO] 👀 BTC on binance @ $66,652.86 | Score: +1.90 (leaning bullish) | RSI:53 MACD:+0.9 Stoch:52 EMA:-0.2 OBV:confirmed_up VWAP:-0.3
+2026-03-30 16:09:58,246 [INFO] 👀 BTC on kraken @ $66,627.60 | Score: +0.77 (leaning bullish) | RSI:51 MACD:+0.8 Stoch:51 EMA:-0.3 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:10:00,718 [INFO] 👀 ETH on binance @ $2,024.82 | Score: -0.49 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.8 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:10:00,718 [INFO] 👀 ETH on kraken @ $2,026.02 | Score: -0.05 (leaning bearish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.7 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:10:03,466 [INFO] 👀 SOL on binance @ $82.70 | Score: +0.35 (leaning bullish) | RSI:51 MACD:+1.0 Stoch:59 EMA:-0.6 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:10:03,466 [INFO] 👀 SOL on kraken @ $82.70 | Score: +0.86 (leaning bullish) | RSI:50 MACD:+1.0 Stoch:63 EMA:-0.4 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:10:21,000 [INFO] ⏳ BTC on binance @ $66,652.86 | Score: +2.19 BUY signal | Confirming: 1/2 scans
+2026-03-30 16:10:21,000 [INFO] 👀 BTC on kraken @ $66,627.60 | Score: +1.02 (leaning bullish) | RSI:51 MACD:+0.9 Stoch:51 EMA:-0.2 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:10:23,962 [INFO] 👀 ETH on binance @ $2,024.82 | Score: -0.24 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.7 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:10:23,962 [INFO] 👀 ETH on kraken @ $2,026.03 | Score: +0.25 (leaning bullish) | RSI:45 MACD:+1.0 Stoch:59 EMA:-0.6 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:10:26,446 [INFO] 👀 SOL on binance @ $82.70 | Score: +0.77 (leaning bullish) | RSI:51 MACD:+1.0 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:10:26,446 [INFO] 👀 SOL on kraken @ $82.71 | Score: +0.89 (leaning bullish) | RSI:50 MACD:+1.0 Stoch:63 EMA:-0.4 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:10:44,152 [INFO] [32m🧪 DRY RUN BUY: BTC on binance @ $66,661.20[0m | Score: +2.22 | SL: $66,196.99 (0.70%) TP: $67,989.58 (1.99%) Fee: 0.20% | RSI:54 MACD:+0.9 Stoch:53/84 EMA:-0.1 OBV:confirmed_up VWAP:-0.3 ATR:0.46%
+2026-03-30 16:10:46,641 [INFO] 👀 ETH on binance @ $2,024.82 | Score: -0.24 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.7 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:10:46,641 [INFO] 👀 ETH on kraken @ $2,026.03 | Score: +0.25 (leaning bullish) | RSI:45 MACD:+1.0 Stoch:59 EMA:-0.6 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:10:49,123 [INFO] 👀 SOL on binance @ $82.70 | Score: +0.77 (leaning bullish) | RSI:51 MACD:+1.0 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:10:49,123 [INFO] 👀 SOL on kraken @ $82.76 | Score: +1.02 (leaning bullish) | RSI:52 MACD:+1.0 Stoch:64 EMA:-0.4 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:11:09,239 [INFO] 👀 ETH on binance @ $2,024.82 | Score: -0.24 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.7 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:11:09,240 [INFO] 👀 ETH on kraken @ $2,026.03 | Score: +0.25 (leaning bullish) | RSI:45 MACD:+1.0 Stoch:59 EMA:-0.6 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:11:11,687 [INFO] 👀 SOL on binance @ $82.70 | Score: +0.77 (leaning bullish) | RSI:51 MACD:+1.0 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:11:11,687 [INFO] 👀 SOL on kraken @ $82.76 | Score: +1.02 (leaning bullish) | RSI:52 MACD:+1.0 Stoch:64 EMA:-0.4 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:11:31,801 [INFO] 👀 ETH on binance @ $2,024.82 | Score: -0.24 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.7 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:11:31,801 [INFO] 👀 ETH on kraken @ $2,026.03 | Score: +0.25 (leaning bullish) | RSI:45 MACD:+1.0 Stoch:59 EMA:-0.6 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:11:34,239 [INFO] 👀 SOL on binance @ $82.70 | Score: +0.77 (leaning bullish) | RSI:51 MACD:+1.0 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:11:34,239 [INFO] 👀 SOL on kraken @ $82.76 | Score: +1.02 (leaning bullish) | RSI:52 MACD:+1.0 Stoch:64 EMA:-0.4 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:11:54,238 [INFO] 👀 ETH on binance @ $2,024.82 | Score: -0.24 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.7 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:11:54,239 [INFO] 👀 ETH on kraken @ $2,026.03 | Score: +0.25 (leaning bullish) | RSI:45 MACD:+1.0 Stoch:59 EMA:-0.6 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:11:56,627 [INFO] 👀 SOL on binance @ $82.70 | Score: +0.77 (leaning bullish) | RSI:51 MACD:+1.0 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:11:56,627 [INFO] 👀 SOL on kraken @ $82.75 | Score: +1.00 (leaning bullish) | RSI:52 MACD:+1.0 Stoch:63 EMA:-0.4 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:12:16,666 [INFO] 👀 ETH on binance @ $2,026.44 | Score: -0.50 (leaning bearish) | RSI:46 MACD:+0.9 Stoch:60 EMA:-0.6 OBV:confirmed_down VWAP:-0.5
+2026-03-30 16:12:16,666 [INFO] 👀 ETH on kraken @ $2,026.03 | Score: +0.25 (leaning bullish) | RSI:45 MACD:+1.0 Stoch:59 EMA:-0.6 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:12:19,160 [INFO] 👀 SOL on binance @ $82.70 | Score: +0.77 (leaning bullish) | RSI:51 MACD:+1.0 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:12:19,161 [INFO] 👀 SOL on kraken @ $82.77 | Score: +1.05 (leaning bullish) | RSI:53 MACD:+1.0 Stoch:64 EMA:-0.3 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:12:39,038 [INFO] 👀 ETH on binance @ $2,026.44 | Score: -0.50 (leaning bearish) | RSI:46 MACD:+0.9 Stoch:60 EMA:-0.6 OBV:confirmed_down VWAP:-0.5
+2026-03-30 16:12:39,038 [INFO] 👀 ETH on kraken @ $2,026.08 | Score: +0.26 (leaning bullish) | RSI:45 MACD:+1.0 Stoch:59 EMA:-0.6 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:12:41,390 [INFO] 👀 SOL on binance @ $82.70 | Score: +0.77 (leaning bullish) | RSI:51 MACD:+1.0 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:12:41,390 [INFO] 👀 SOL on kraken @ $82.77 | Score: +1.06 (leaning bullish) | RSI:53 MACD:+1.0 Stoch:64 EMA:-0.3 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:12:41,390 [INFO] 📊 Scan #40 | Open positions: 1 | Trades: 0 (W:0 L:0) | P&L: $+0.00
+2026-03-30 16:13:01,338 [INFO] 👀 ETH on binance @ $2,026.44 | Score: -0.50 (leaning bearish) | RSI:46 MACD:+0.9 Stoch:60 EMA:-0.6 OBV:confirmed_down VWAP:-0.5
+2026-03-30 16:13:01,338 [INFO] 👀 ETH on kraken @ $2,026.08 | Score: +0.26 (leaning bullish) | RSI:45 MACD:+1.0 Stoch:59 EMA:-0.6 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:13:04,041 [INFO] 👀 SOL on binance @ $82.70 | Score: +0.77 (leaning bullish) | RSI:51 MACD:+1.0 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:13:04,041 [INFO] 👀 SOL on kraken @ $82.77 | Score: +1.06 (leaning bullish) | RSI:53 MACD:+1.0 Stoch:64 EMA:-0.3 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:13:24,092 [INFO] 👀 ETH on binance @ $2,026.44 | Score: -0.50 (leaning bearish) | RSI:46 MACD:+0.9 Stoch:60 EMA:-0.6 OBV:confirmed_down VWAP:-0.5
+2026-03-30 16:13:24,092 [INFO] 👀 ETH on kraken @ $2,025.56 | Score: +0.18 (leaning bullish) | RSI:44 MACD:+0.9 Stoch:59 EMA:-0.6 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:13:26,557 [INFO] 👀 SOL on binance @ $82.70 | Score: +0.77 (leaning bullish) | RSI:51 MACD:+1.0 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:13:26,558 [INFO] 👀 SOL on kraken @ $82.75 | Score: +1.02 (leaning bullish) | RSI:52 MACD:+1.0 Stoch:63 EMA:-0.4 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:13:46,689 [INFO] 👀 ETH on binance @ $2,026.44 | Score: -0.50 (leaning bearish) | RSI:46 MACD:+0.9 Stoch:60 EMA:-0.6 OBV:confirmed_down VWAP:-0.5
+2026-03-30 16:13:46,690 [INFO] 👀 ETH on kraken @ $2,025.56 | Score: +0.18 (leaning bullish) | RSI:44 MACD:+0.9 Stoch:59 EMA:-0.6 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:13:49,292 [INFO] 👀 SOL on binance @ $82.70 | Score: +0.77 (leaning bullish) | RSI:51 MACD:+1.0 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:13:49,292 [INFO] 👀 SOL on kraken @ $82.74 | Score: +0.99 (leaning bullish) | RSI:52 MACD:+1.0 Stoch:63 EMA:-0.4 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:14:09,615 [INFO] 👀 ETH on binance @ $2,024.81 | Score: -0.26 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.7 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:14:09,616 [INFO] 👀 ETH on kraken @ $2,025.06 | Score: +0.10 (leaning bullish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.7 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:14:12,059 [INFO] 👀 SOL on binance @ $82.70 | Score: +0.77 (leaning bullish) | RSI:51 MACD:+1.0 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:14:12,059 [INFO] 👀 SOL on kraken @ $82.74 | Score: +0.99 (leaning bullish) | RSI:52 MACD:+1.0 Stoch:63 EMA:-0.4 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:14:32,416 [INFO] 👀 ETH on binance @ $2,024.81 | Score: -0.26 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.7 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:14:32,417 [INFO] 👀 ETH on kraken @ $2,025.06 | Score: +0.10 (leaning bullish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.7 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:14:34,874 [INFO] 👀 SOL on binance @ $82.70 | Score: +0.77 (leaning bullish) | RSI:51 MACD:+1.0 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:14:34,874 [INFO] 👀 SOL on kraken @ $82.74 | Score: +0.99 (leaning bullish) | RSI:52 MACD:+1.0 Stoch:63 EMA:-0.4 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:14:54,969 [INFO] 👀 ETH on binance @ $2,024.81 | Score: -0.26 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.7 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:14:54,969 [INFO] 👀 ETH on kraken @ $2,025.06 | Score: +0.10 (leaning bullish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.7 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:14:57,319 [INFO] 👀 SOL on binance @ $82.70 | Score: +0.77 (leaning bullish) | RSI:51 MACD:+1.0 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:14:57,319 [INFO] 👀 SOL on kraken @ $82.74 | Score: +0.99 (leaning bullish) | RSI:52 MACD:+1.0 Stoch:63 EMA:-0.4 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:15:17,390 [INFO] 👀 ETH on binance @ $2,024.81 | Score: -0.05 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.6 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:15:17,390 [INFO] 👀 ETH on kraken @ $2,025.06 | Score: +0.27 (leaning bullish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.6 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:15:19,928 [INFO] 👀 SOL on binance @ $82.70 | Score: +1.10 (leaning bullish) | RSI:51 MACD:+1.0 Stoch:59 EMA:-0.2 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:15:19,928 [INFO] 👀 SOL on kraken @ $82.75 | Score: +1.31 (leaning bullish) | RSI:52 MACD:+1.0 Stoch:63 EMA:-0.2 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:15:39,963 [INFO] 👀 ETH on binance @ $2,024.81 | Score: -0.05 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.6 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:15:39,963 [INFO] 👀 ETH on kraken @ $2,025.06 | Score: +0.27 (leaning bullish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.6 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:15:42,570 [INFO] 👀 SOL on binance @ $82.77 | Score: +1.26 (leaning bullish) | RSI:54 MACD:+1.0 Stoch:60 EMA:-0.2 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:15:42,570 [INFO] 👀 SOL on kraken @ $82.75 | Score: +1.31 (leaning bullish) | RSI:52 MACD:+1.0 Stoch:63 EMA:-0.2 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:16:02,612 [INFO] 👀 ETH on binance @ $2,024.81 | Score: -0.05 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.6 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:16:02,612 [INFO] 👀 ETH on kraken @ $2,024.65 | Score: +0.21 (leaning bullish) | RSI:43 MACD:+0.9 Stoch:58 EMA:-0.6 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:16:05,416 [INFO] 👀 SOL on binance @ $82.77 | Score: +1.26 (leaning bullish) | RSI:54 MACD:+1.0 Stoch:60 EMA:-0.2 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:16:05,416 [INFO] 👀 SOL on kraken @ $82.74 | Score: +1.29 (leaning bullish) | RSI:52 MACD:+1.0 Stoch:63 EMA:-0.2 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:16:25,662 [INFO] 👀 ETH on binance @ $2,024.81 | Score: -0.05 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.6 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:16:25,662 [INFO] 👀 ETH on kraken @ $2,022.94 | Score: -1.11 (leaning bearish) | RSI:40 MACD:+0.8 Stoch:57 EMA:-0.9 OBV:confirmed_down VWAP:-0.5
+2026-03-30 16:16:28,099 [INFO] 👀 SOL on binance @ $82.77 | Score: +1.26 (leaning bullish) | RSI:54 MACD:+1.0 Stoch:60 EMA:-0.2 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:16:28,099 [INFO] 👀 SOL on kraken @ $82.73 | Score: +1.16 (leaning bullish) | RSI:51 MACD:+1.0 Stoch:63 EMA:-0.2 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:16:48,107 [INFO] 👀 ETH on binance @ $2,024.81 | Score: -0.05 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.6 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:16:48,107 [INFO] 👀 ETH on kraken @ $2,024.09 | Score: +0.12 (leaning bullish) | RSI:42 MACD:+0.9 Stoch:58 EMA:-0.6 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:16:50,465 [INFO] 👀 SOL on binance @ $82.77 | Score: +1.26 (leaning bullish) | RSI:54 MACD:+1.0 Stoch:60 EMA:-0.2 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:16:50,465 [INFO] 👀 SOL on kraken @ $82.73 | Score: +1.16 (leaning bullish) | RSI:51 MACD:+1.0 Stoch:63 EMA:-0.2 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:17:10,478 [INFO] 👀 ETH on binance @ $2,024.81 | Score: -0.05 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.6 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:17:10,478 [INFO] 👀 ETH on kraken @ $2,024.09 | Score: +0.12 (leaning bullish) | RSI:42 MACD:+0.9 Stoch:58 EMA:-0.6 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:17:12,917 [INFO] 👀 SOL on binance @ $82.77 | Score: +1.26 (leaning bullish) | RSI:54 MACD:+1.0 Stoch:60 EMA:-0.2 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:17:12,918 [INFO] 👀 SOL on kraken @ $82.73 | Score: +1.16 (leaning bullish) | RSI:51 MACD:+1.0 Stoch:63 EMA:-0.2 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:17:33,176 [INFO] 👀 ETH on binance @ $2,024.81 | Score: -0.05 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.6 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:17:33,176 [INFO] 👀 ETH on kraken @ $2,024.09 | Score: +0.12 (leaning bullish) | RSI:42 MACD:+0.9 Stoch:58 EMA:-0.6 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:17:35,606 [INFO] 👀 SOL on binance @ $82.77 | Score: +1.26 (leaning bullish) | RSI:54 MACD:+1.0 Stoch:60 EMA:-0.2 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:17:35,606 [INFO] 👀 SOL on kraken @ $82.73 | Score: +1.16 (leaning bullish) | RSI:51 MACD:+1.0 Stoch:63 EMA:-0.2 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:17:57,584 [INFO] 👀 ETH on binance @ $2,024.81 | Score: -0.05 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.6 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:17:57,584 [INFO] 👀 ETH on kraken @ $2,022.43 | Score: -1.31 (leaning bearish) | RSI:40 MACD:+0.8 Stoch:57 EMA:-0.9 OBV:confirmed_down VWAP:-0.5
+2026-03-30 16:18:00,224 [INFO] 👀 SOL on binance @ $82.73 | Score: +1.17 (leaning bullish) | RSI:52 MACD:+1.0 Stoch:59 EMA:-0.2 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:18:00,224 [INFO] 👀 SOL on kraken @ $82.73 | Score: +1.16 (leaning bullish) | RSI:51 MACD:+1.0 Stoch:63 EMA:-0.2 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:18:20,148 [INFO] 👀 ETH on binance @ $2,024.81 | Score: -0.05 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.6 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:18:20,148 [INFO] 👀 ETH on kraken @ $2,022.54 | Score: -1.20 (leaning bearish) | RSI:40 MACD:+0.8 Stoch:57 EMA:-0.9 OBV:confirmed_down VWAP:-0.5
+2026-03-30 16:18:22,674 [INFO] 👀 SOL on binance @ $82.73 | Score: +1.17 (leaning bullish) | RSI:52 MACD:+1.0 Stoch:59 EMA:-0.2 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:18:22,675 [INFO] 👀 SOL on kraken @ $82.73 | Score: +1.16 (leaning bullish) | RSI:51 MACD:+1.0 Stoch:63 EMA:-0.2 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:18:42,681 [INFO] 👀 ETH on binance @ $2,024.81 | Score: -0.05 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.6 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:18:42,681 [INFO] 👀 ETH on kraken @ $2,022.42 | Score: -1.22 (leaning bearish) | RSI:40 MACD:+0.8 Stoch:57 EMA:-0.9 OBV:confirmed_down VWAP:-0.5
+2026-03-30 16:18:45,066 [INFO] 👀 SOL on binance @ $82.73 | Score: +1.17 (leaning bullish) | RSI:52 MACD:+1.0 Stoch:59 EMA:-0.2 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:18:45,066 [INFO] 👀 SOL on kraken @ $82.69 | Score: +1.03 (leaning bullish) | RSI:50 MACD:+1.0 Stoch:62 EMA:-0.3 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:19:05,357 [INFO] 👀 ETH on binance @ $2,024.81 | Score: -0.05 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.6 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:19:05,357 [INFO] 👀 ETH on kraken @ $2,022.60 | Score: -1.20 (leaning bearish) | RSI:40 MACD:+0.8 Stoch:57 EMA:-0.9 OBV:confirmed_down VWAP:-0.5
+2026-03-30 16:19:07,804 [INFO] 👀 SOL on binance @ $82.73 | Score: +1.17 (leaning bullish) | RSI:52 MACD:+1.0 Stoch:59 EMA:-0.2 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:19:07,804 [INFO] 👀 SOL on kraken @ $82.73 | Score: +1.12 (leaning bullish) | RSI:51 MACD:+1.0 Stoch:63 EMA:-0.2 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:19:27,747 [INFO] 👀 ETH on binance @ $2,024.81 | Score: -0.05 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.6 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:19:27,747 [INFO] 👀 ETH on kraken @ $2,022.60 | Score: -1.20 (leaning bearish) | RSI:40 MACD:+0.8 Stoch:57 EMA:-0.9 OBV:confirmed_down VWAP:-0.5
+2026-03-30 16:19:30,189 [INFO] 👀 SOL on binance @ $82.73 | Score: +1.17 (leaning bullish) | RSI:52 MACD:+1.0 Stoch:59 EMA:-0.2 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:19:30,189 [INFO] 👀 SOL on kraken @ $82.75 | Score: +1.46 (leaning bullish) | RSI:52 MACD:+1.0 Stoch:63 EMA:-0.2 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:19:50,199 [INFO] 👀 ETH on binance @ $2,024.81 | Score: -0.05 (leaning bearish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.6 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:19:50,199 [INFO] 👀 ETH on kraken @ $2,023.89 | Score: -0.59 (leaning bearish) | RSI:42 MACD:+0.9 Stoch:58 EMA:-0.6 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:19:52,717 [INFO] 👀 SOL on binance @ $82.73 | Score: +1.17 (leaning bullish) | RSI:52 MACD:+1.0 Stoch:59 EMA:-0.2 OBV:bearish_div VWAP:-0.3
+2026-03-30 16:19:52,718 [INFO] 👀 SOL on kraken @ $82.75 | Score: +1.46 (leaning bullish) | RSI:52 MACD:+1.0 Stoch:63 EMA:-0.2 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:20:12,655 [INFO] 👀 ETH on binance @ $2,024.81 | Score: +0.11 (leaning bullish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.5 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:20:12,655 [INFO] 👀 ETH on kraken @ $2,023.89 | Score: -0.47 (leaning bearish) | RSI:42 MACD:+0.8 Stoch:58 EMA:-0.5 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:20:15,104 [INFO] ⏳ SOL on binance @ $82.83 | Score: +2.67 BUY signal | Confirming: 1/2 scans
+2026-03-30 16:20:15,104 [INFO] 👀 SOL on kraken @ $82.75 | Score: +1.68 (leaning bullish) | RSI:52 MACD:+1.0 Stoch:63 EMA:-0.1 OBV:confirmed_up VWAP:-0.4
+2026-03-30 16:20:15,104 [INFO] 📊 Scan #60 | Open positions: 1 | Trades: 0 (W:0 L:0) | P&L: $+0.00
+2026-03-30 16:20:35,134 [INFO] 👀 ETH on binance @ $2,024.81 | Score: +0.11 (leaning bullish) | RSI:43 MACD:+0.9 Stoch:59 EMA:-0.5 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:20:35,134 [INFO] 👀 ETH on kraken @ $2,025.44 | Score: -0.22 (leaning bearish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.5 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:20:37,680 [INFO] [32m🧪 DRY RUN BUY: SOL on binance @ $82.83[0m | Score: +2.67 | SL: $82.07 (0.92%) TP: $84.85 (2.43%) Fee: 0.20% | RSI:56 MACD:+1.0 Stoch:61/85 EMA:+0.5 OBV:bearish_div VWAP:-0.3 ATR:0.61%
+2026-03-30 16:20:57,827 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:20:57,828 [INFO] 👀 ETH on kraken @ $2,025.96 | Score: -0.14 (leaning bearish) | RSI:46 MACD:+0.9 Stoch:59 EMA:-0.5 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:21:20,377 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:21:20,377 [INFO] 👀 ETH on kraken @ $2,025.96 | Score: -0.14 (leaning bearish) | RSI:46 MACD:+0.9 Stoch:59 EMA:-0.5 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:21:42,755 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:21:42,756 [INFO] 👀 ETH on kraken @ $2,025.96 | Score: -0.14 (leaning bearish) | RSI:46 MACD:+0.9 Stoch:59 EMA:-0.5 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:22:05,655 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:22:05,655 [INFO] 👀 ETH on kraken @ $2,025.98 | Score: -0.13 (leaning bearish) | RSI:46 MACD:+0.9 Stoch:59 EMA:-0.5 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:22:28,086 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:22:28,087 [INFO] 👀 ETH on kraken @ $2,025.98 | Score: -0.13 (leaning bearish) | RSI:46 MACD:+0.9 Stoch:59 EMA:-0.5 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:22:50,549 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:22:50,549 [INFO] 👀 ETH on kraken @ $2,025.82 | Score: -0.16 (leaning bearish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.5 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:23:13,038 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:23:13,039 [INFO] 👀 ETH on kraken @ $2,025.82 | Score: -0.15 (leaning bearish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.5 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:23:35,573 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:23:35,574 [INFO] 👀 ETH on kraken @ $2,025.82 | Score: -0.15 (leaning bearish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.5 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:23:58,045 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:23:58,046 [INFO] 👀 ETH on kraken @ $2,025.82 | Score: -0.15 (leaning bearish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.5 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:24:20,444 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:24:20,445 [INFO] 👀 ETH on kraken @ $2,025.82 | Score: -0.15 (leaning bearish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.5 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:24:42,893 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:24:42,894 [INFO] 👀 ETH on kraken @ $2,025.82 | Score: -0.15 (leaning bearish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.5 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:25:05,720 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +1.04 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:25:05,721 [INFO] 👀 ETH on kraken @ $2,026.01 | Score: +0.64 (leaning bullish) | RSI:46 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:25:28,469 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +1.04 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:25:28,469 [INFO] 👀 ETH on kraken @ $2,026.01 | Score: +0.64 (leaning bullish) | RSI:46 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:25:51,011 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +1.04 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:25:51,011 [INFO] 👀 ETH on kraken @ $2,026.01 | Score: +0.64 (leaning bullish) | RSI:46 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:26:13,490 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +1.04 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:26:13,491 [INFO] 👀 ETH on kraken @ $2,026.01 | Score: +0.64 (leaning bullish) | RSI:46 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:26:36,257 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +1.04 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:26:36,259 [INFO] 👀 ETH on kraken @ $2,026.01 | Score: +0.64 (leaning bullish) | RSI:46 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:26:58,765 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +1.04 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:26:58,765 [INFO] 👀 ETH on kraken @ $2,025.67 | Score: +0.61 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:27:23,938 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +1.04 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:27:23,939 [INFO] 👀 ETH on kraken @ $2,025.67 | Score: +0.59 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:27:47,181 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +1.04 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:27:47,181 [INFO] 👀 ETH on kraken @ $2,025.38 | Score: +0.54 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:27:49,630 [INFO] 📊 Scan #80 | Open positions: 2 | Trades: 0 (W:0 L:0) | P&L: $+0.00
+2026-03-30 16:28:09,635 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +1.04 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:28:09,636 [INFO] 👀 ETH on kraken @ $2,025.38 | Score: +0.54 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:28:32,066 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +1.04 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:28:32,067 [INFO] 👀 ETH on kraken @ $2,025.38 | Score: +0.54 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:28:54,407 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +1.04 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:28:54,407 [INFO] 👀 ETH on kraken @ $2,025.38 | Score: +0.54 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:29:16,799 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +1.04 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:29:16,799 [INFO] 👀 ETH on kraken @ $2,025.38 | Score: +0.54 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:29:39,126 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +1.04 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:29:39,127 [INFO] 👀 ETH on kraken @ $2,025.73 | Score: +0.60 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:30:01,906 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +1.04 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.4 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:30:01,907 [INFO] 👀 ETH on kraken @ $2,025.73 | Score: +0.68 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:30:24,323 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +1.12 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:30:24,324 [INFO] 👀 ETH on kraken @ $2,025.73 | Score: +0.68 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:30:46,937 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +1.12 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:30:46,937 [INFO] 👀 ETH on kraken @ $2,025.73 | Score: +0.68 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:31:09,403 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +1.12 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:31:09,403 [INFO] 👀 ETH on kraken @ $2,025.73 | Score: +0.68 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:31:31,909 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +1.12 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:31:31,910 [INFO] 👀 ETH on kraken @ $2,025.73 | Score: +0.68 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:31:54,244 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +1.12 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:31:54,244 [INFO] 👀 ETH on kraken @ $2,025.93 | Score: +0.71 (leaning bullish) | RSI:46 MACD:+0.9 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:32:16,689 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +1.12 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:32:16,689 [INFO] 👀 ETH on kraken @ $2,025.93 | Score: +0.71 (leaning bullish) | RSI:46 MACD:+0.9 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:32:39,157 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +1.12 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:32:39,157 [INFO] 👀 ETH on kraken @ $2,025.23 | Score: +0.60 (leaning bullish) | RSI:44 MACD:+0.9 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:33:01,702 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +1.12 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:33:01,704 [INFO] 👀 ETH on kraken @ $2,025.23 | Score: +0.60 (leaning bullish) | RSI:44 MACD:+0.9 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:33:24,367 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +1.12 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:33:24,367 [INFO] 👀 ETH on kraken @ $2,025.23 | Score: +0.60 (leaning bullish) | RSI:44 MACD:+0.9 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:33:46,758 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +1.12 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:33:46,758 [INFO] 👀 ETH on kraken @ $2,025.23 | Score: +0.60 (leaning bullish) | RSI:44 MACD:+0.9 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:34:09,238 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +1.12 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:34:09,239 [INFO] 👀 ETH on kraken @ $2,023.68 | Score: -0.62 (leaning bearish) | RSI:42 MACD:+0.8 Stoch:58 EMA:-0.6 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:34:32,646 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +1.12 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:34:32,647 [INFO] 👀 ETH on kraken @ $2,021.27 | Score: -1.00 (leaning bearish) | RSI:39 MACD:+0.7 Stoch:56 EMA:-0.7 OBV:confirmed_down VWAP:-0.5
+2026-03-30 16:34:55,123 [INFO] 👀 ETH on binance @ $2,025.88 | Score: +1.12 (leaning bullish) | RSI:45 MACD:+0.9 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:34:55,123 [INFO] 👀 ETH on kraken @ $2,021.27 | Score: -1.00 (leaning bearish) | RSI:39 MACD:+0.7 Stoch:56 EMA:-0.7 OBV:confirmed_down VWAP:-0.5
+2026-03-30 16:35:17,549 [INFO] 👀 ETH on binance @ $2,022.45 | Score: -0.46 (leaning bearish) | RSI:40 MACD:+0.7 Stoch:57 EMA:-0.7 OBV:confirmed_down VWAP:+0.6
+2026-03-30 16:35:17,550 [INFO] 👀 ETH on kraken @ $2,022.85 | Score: -0.78 (leaning bearish) | RSI:41 MACD:+0.7 Stoch:57 EMA:-0.6 OBV:confirmed_down VWAP:-0.5
+2026-03-30 16:35:19,992 [INFO] 📊 Scan #100 | Open positions: 2 | Trades: 0 (W:0 L:0) | P&L: $+0.00
+2026-03-30 16:35:40,170 [INFO] 👀 ETH on binance @ $2,022.45 | Score: -0.46 (leaning bearish) | RSI:40 MACD:+0.7 Stoch:57 EMA:-0.7 OBV:confirmed_down VWAP:+0.6
+2026-03-30 16:35:40,170 [INFO] 👀 ETH on kraken @ $2,022.85 | Score: -0.78 (leaning bearish) | RSI:41 MACD:+0.7 Stoch:57 EMA:-0.6 OBV:confirmed_down VWAP:-0.5
+2026-03-30 16:36:02,717 [INFO] 👀 ETH on binance @ $2,022.45 | Score: -0.46 (leaning bearish) | RSI:40 MACD:+0.7 Stoch:57 EMA:-0.7 OBV:confirmed_down VWAP:+0.6
+2026-03-30 16:36:02,718 [INFO] 👀 ETH on kraken @ $2,022.85 | Score: -0.78 (leaning bearish) | RSI:41 MACD:+0.7 Stoch:57 EMA:-0.6 OBV:confirmed_down VWAP:-0.5
+2026-03-30 16:36:25,074 [INFO] 👀 ETH on binance @ $2,022.45 | Score: -0.46 (leaning bearish) | RSI:40 MACD:+0.7 Stoch:57 EMA:-0.7 OBV:confirmed_down VWAP:+0.6
+2026-03-30 16:36:25,075 [INFO] 👀 ETH on kraken @ $2,022.85 | Score: -0.78 (leaning bearish) | RSI:41 MACD:+0.7 Stoch:57 EMA:-0.6 OBV:confirmed_down VWAP:-0.5
+2026-03-30 16:36:47,664 [INFO] 👀 ETH on binance @ $2,022.45 | Score: -0.46 (leaning bearish) | RSI:40 MACD:+0.7 Stoch:57 EMA:-0.7 OBV:confirmed_down VWAP:+0.6
+2026-03-30 16:36:47,664 [INFO] 👀 ETH on kraken @ $2,022.85 | Score: -0.78 (leaning bearish) | RSI:41 MACD:+0.7 Stoch:57 EMA:-0.6 OBV:confirmed_down VWAP:-0.5
+2026-03-30 16:37:10,048 [INFO] 👀 ETH on binance @ $2,022.45 | Score: -0.46 (leaning bearish) | RSI:40 MACD:+0.7 Stoch:57 EMA:-0.7 OBV:confirmed_down VWAP:+0.6
+2026-03-30 16:37:10,049 [INFO] 👀 ETH on kraken @ $2,022.85 | Score: -0.78 (leaning bearish) | RSI:41 MACD:+0.7 Stoch:57 EMA:-0.6 OBV:confirmed_down VWAP:-0.5
+2026-03-30 16:37:32,596 [INFO] 👀 ETH on binance @ $2,022.45 | Score: -0.46 (leaning bearish) | RSI:40 MACD:+0.7 Stoch:57 EMA:-0.7 OBV:confirmed_down VWAP:+0.6
+2026-03-30 16:37:32,597 [INFO] 👀 ETH on kraken @ $2,022.85 | Score: -0.78 (leaning bearish) | RSI:41 MACD:+0.7 Stoch:57 EMA:-0.6 OBV:confirmed_down VWAP:-0.5
+2026-03-30 16:37:55,736 [INFO] 👀 ETH on binance @ $2,022.45 | Score: -0.46 (leaning bearish) | RSI:40 MACD:+0.7 Stoch:57 EMA:-0.7 OBV:confirmed_down VWAP:+0.6
+2026-03-30 16:37:55,737 [INFO] 👀 ETH on kraken @ $2,022.85 | Score: -0.78 (leaning bearish) | RSI:41 MACD:+0.7 Stoch:57 EMA:-0.6 OBV:confirmed_down VWAP:-0.5
+2026-03-30 16:38:18,315 [INFO] 👀 ETH on binance @ $2,022.45 | Score: -0.46 (leaning bearish) | RSI:40 MACD:+0.7 Stoch:57 EMA:-0.7 OBV:confirmed_down VWAP:+0.6
+2026-03-30 16:38:18,316 [INFO] 👀 ETH on kraken @ $2,022.36 | Score: -0.90 (leaning bearish) | RSI:40 MACD:+0.7 Stoch:57 EMA:-0.7 OBV:confirmed_down VWAP:-0.5
+2026-03-30 16:38:41,057 [INFO] 👀 ETH on binance @ $2,022.45 | Score: -0.46 (leaning bearish) | RSI:40 MACD:+0.7 Stoch:57 EMA:-0.7 OBV:confirmed_down VWAP:+0.6
+2026-03-30 16:38:41,058 [INFO] 👀 ETH on kraken @ $2,022.36 | Score: -0.90 (leaning bearish) | RSI:40 MACD:+0.7 Stoch:57 EMA:-0.7 OBV:confirmed_down VWAP:-0.5
+2026-03-30 16:39:03,764 [INFO] 👀 ETH on binance @ $2,022.45 | Score: -0.46 (leaning bearish) | RSI:40 MACD:+0.7 Stoch:57 EMA:-0.7 OBV:confirmed_down VWAP:+0.6
+2026-03-30 16:39:03,764 [INFO] 👀 ETH on kraken @ $2,022.93 | Score: -0.76 (leaning bearish) | RSI:41 MACD:+0.7 Stoch:57 EMA:-0.6 OBV:confirmed_down VWAP:-0.5
+2026-03-30 16:39:26,212 [INFO] 👀 ETH on binance @ $2,022.45 | Score: -0.46 (leaning bearish) | RSI:40 MACD:+0.7 Stoch:57 EMA:-0.7 OBV:confirmed_down VWAP:+0.6
+2026-03-30 16:39:26,213 [INFO] 👀 ETH on kraken @ $2,022.93 | Score: -0.76 (leaning bearish) | RSI:41 MACD:+0.7 Stoch:57 EMA:-0.6 OBV:confirmed_down VWAP:-0.5
+2026-03-30 16:39:48,652 [INFO] 👀 ETH on binance @ $2,022.45 | Score: -0.46 (leaning bearish) | RSI:40 MACD:+0.7 Stoch:57 EMA:-0.7 OBV:confirmed_down VWAP:+0.6
+2026-03-30 16:39:48,652 [INFO] 👀 ETH on kraken @ $2,022.93 | Score: -0.76 (leaning bearish) | RSI:41 MACD:+0.7 Stoch:57 EMA:-0.6 OBV:confirmed_down VWAP:-0.5
+2026-03-30 16:40:11,076 [INFO] 👀 ETH on binance @ $2,022.45 | Score: -0.47 (leaning bearish) | RSI:40 MACD:+0.6 Stoch:57 EMA:-0.7 OBV:confirmed_down VWAP:+0.6
+2026-03-30 16:40:11,076 [INFO] 👀 ETH on kraken @ $2,024.52 | Score: -0.06 (leaning bearish) | RSI:44 MACD:+0.7 Stoch:58 EMA:-0.3 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:40:33,595 [INFO] 👀 ETH on binance @ $2,024.91 | Score: +0.28 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:40:33,596 [INFO] 👀 ETH on kraken @ $2,024.52 | Score: -0.06 (leaning bearish) | RSI:44 MACD:+0.7 Stoch:58 EMA:-0.3 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:40:56,087 [INFO] 👀 ETH on binance @ $2,024.91 | Score: +0.28 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:40:56,087 [INFO] 👀 ETH on kraken @ $2,025.19 | Score: +0.05 (leaning bullish) | RSI:46 MACD:+0.8 Stoch:59 EMA:-0.3 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:41:18,644 [INFO] 👀 ETH on binance @ $2,024.91 | Score: +0.28 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:41:18,644 [INFO] 👀 ETH on kraken @ $2,025.19 | Score: +0.05 (leaning bullish) | RSI:46 MACD:+0.8 Stoch:59 EMA:-0.3 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:41:41,116 [INFO] 👀 ETH on binance @ $2,024.91 | Score: +0.28 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:41:41,116 [INFO] 👀 ETH on kraken @ $2,024.12 | Score: -0.14 (leaning bearish) | RSI:44 MACD:+0.7 Stoch:58 EMA:-0.3 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:42:03,623 [INFO] 👀 ETH on binance @ $2,024.91 | Score: +0.28 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:42:03,624 [INFO] 👀 ETH on kraken @ $2,024.12 | Score: -0.14 (leaning bearish) | RSI:44 MACD:+0.7 Stoch:58 EMA:-0.3 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:42:26,200 [INFO] 👀 ETH on binance @ $2,024.91 | Score: +0.28 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:42:26,201 [INFO] 👀 ETH on kraken @ $2,023.44 | Score: -0.65 (leaning bearish) | RSI:43 MACD:+0.7 Stoch:58 EMA:-0.6 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:42:49,041 [INFO] 👀 ETH on binance @ $2,024.91 | Score: +0.28 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:42:49,042 [INFO] 👀 ETH on kraken @ $2,023.44 | Score: -0.65 (leaning bearish) | RSI:43 MACD:+0.7 Stoch:58 EMA:-0.6 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:42:51,798 [INFO] 📊 Scan #120 | Open positions: 2 | Trades: 0 (W:0 L:0) | P&L: $+0.00
+2026-03-30 16:43:11,624 [INFO] 👀 ETH on binance @ $2,024.91 | Score: +0.28 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:43:11,625 [INFO] 👀 ETH on kraken @ $2,023.44 | Score: -0.65 (leaning bearish) | RSI:43 MACD:+0.7 Stoch:58 EMA:-0.6 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:43:34,319 [INFO] 👀 ETH on binance @ $2,024.91 | Score: +0.28 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:43:34,320 [INFO] 👀 ETH on kraken @ $2,023.44 | Score: -0.65 (leaning bearish) | RSI:43 MACD:+0.7 Stoch:58 EMA:-0.6 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:43:56,839 [INFO] 👀 ETH on binance @ $2,024.91 | Score: +0.28 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:43:56,839 [INFO] 👀 ETH on kraken @ $2,023.44 | Score: -0.65 (leaning bearish) | RSI:43 MACD:+0.7 Stoch:58 EMA:-0.6 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:44:19,181 [INFO] 👀 ETH on binance @ $2,024.91 | Score: +0.28 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:44:19,181 [INFO] 👀 ETH on kraken @ $2,024.10 | Score: -0.15 (leaning bearish) | RSI:44 MACD:+0.7 Stoch:58 EMA:-0.3 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:44:42,674 [INFO] 👀 ETH on binance @ $2,024.91 | Score: +0.28 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:44:42,674 [INFO] 👀 ETH on kraken @ $2,023.92 | Score: -0.58 (leaning bearish) | RSI:44 MACD:+0.7 Stoch:58 EMA:-0.5 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:45:05,374 [INFO] 👀 ETH on binance @ $2,024.91 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:45:05,374 [INFO] 👀 ETH on kraken @ $2,024.45 | Score: +0.43 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:58 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:45:27,674 [INFO] 👀 ETH on binance @ $2,024.91 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:45:27,674 [INFO] 👀 ETH on kraken @ $2,024.45 | Score: +0.43 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:58 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:45:50,287 [INFO] 👀 ETH on binance @ $2,024.91 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:45:50,287 [INFO] 👀 ETH on kraken @ $2,024.45 | Score: +0.43 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:58 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:46:12,799 [INFO] 👀 ETH on binance @ $2,024.91 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:46:12,799 [INFO] 👀 ETH on kraken @ $2,024.45 | Score: +0.43 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:58 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:46:34,976 [INFO] 👀 ETH on binance @ $2,024.91 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:46:34,976 [INFO] 👀 ETH on kraken @ $2,024.45 | Score: +0.43 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:58 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:46:57,327 [INFO] 👀 ETH on binance @ $2,024.91 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:46:57,327 [INFO] 👀 ETH on kraken @ $2,024.45 | Score: +0.43 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:58 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:47:19,597 [INFO] 👀 ETH on binance @ $2,024.91 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:47:19,597 [INFO] 👀 ETH on kraken @ $2,024.45 | Score: +0.43 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:58 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:47:41,990 [INFO] 👀 ETH on binance @ $2,024.91 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:47:41,990 [INFO] 👀 ETH on kraken @ $2,024.45 | Score: +0.43 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:58 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:48:04,489 [INFO] 👀 ETH on binance @ $2,024.91 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:48:04,489 [INFO] 👀 ETH on kraken @ $2,024.24 | Score: +0.40 (leaning bullish) | RSI:44 MACD:+0.7 Stoch:58 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:48:26,820 [INFO] 👀 ETH on binance @ $2,024.91 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:48:26,820 [INFO] 👀 ETH on kraken @ $2,024.24 | Score: +0.40 (leaning bullish) | RSI:44 MACD:+0.7 Stoch:58 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:48:49,384 [INFO] 👀 ETH on binance @ $2,024.91 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:48:49,384 [INFO] 👀 ETH on kraken @ $2,024.24 | Score: +0.40 (leaning bullish) | RSI:44 MACD:+0.7 Stoch:58 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:49:12,278 [INFO] 👀 ETH on binance @ $2,024.91 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:49:12,278 [INFO] 👀 ETH on kraken @ $2,024.24 | Score: +0.40 (leaning bullish) | RSI:44 MACD:+0.7 Stoch:58 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:49:34,719 [INFO] 👀 ETH on binance @ $2,024.91 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:49:34,720 [INFO] 👀 ETH on kraken @ $2,024.24 | Score: +0.40 (leaning bullish) | RSI:44 MACD:+0.7 Stoch:58 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:49:57,213 [INFO] 👀 ETH on binance @ $2,024.65 | Score: +0.89 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:49:57,214 [INFO] 👀 ETH on kraken @ $2,023.93 | Score: -0.05 (leaning bearish) | RSI:44 MACD:+0.7 Stoch:58 EMA:-0.5 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:50:19,568 [INFO] 👀 ETH on binance @ $2,024.65 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:50:19,568 [INFO] 👀 ETH on kraken @ $2,023.93 | Score: -0.41 (leaning bearish) | RSI:44 MACD:+0.7 Stoch:58 EMA:-0.5 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:50:21,997 [INFO] 📊 Scan #140 | Open positions: 2 | Trades: 0 (W:0 L:0) | P&L: $+0.00
+2026-03-30 16:50:42,134 [INFO] 👀 ETH on binance @ $2,024.65 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:50:42,135 [INFO] 👀 ETH on kraken @ $2,023.96 | Score: -0.40 (leaning bearish) | RSI:44 MACD:+0.7 Stoch:58 EMA:-0.5 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:51:04,322 [INFO] 👀 ETH on binance @ $2,024.65 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:51:04,323 [INFO] 👀 ETH on kraken @ $2,023.96 | Score: -0.40 (leaning bearish) | RSI:44 MACD:+0.7 Stoch:58 EMA:-0.5 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:51:26,932 [INFO] 👀 ETH on binance @ $2,024.65 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:51:26,932 [INFO] 👀 ETH on kraken @ $2,023.96 | Score: -0.40 (leaning bearish) | RSI:44 MACD:+0.7 Stoch:58 EMA:-0.5 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:51:49,306 [INFO] 👀 ETH on binance @ $2,024.65 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:51:49,306 [INFO] 👀 ETH on kraken @ $2,023.98 | Score: -0.39 (leaning bearish) | RSI:44 MACD:+0.7 Stoch:58 EMA:-0.5 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:52:11,772 [INFO] 👀 ETH on binance @ $2,024.65 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:52:11,772 [INFO] 👀 ETH on kraken @ $2,023.98 | Score: -0.39 (leaning bearish) | RSI:44 MACD:+0.7 Stoch:58 EMA:-0.5 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:52:34,325 [INFO] 👀 ETH on binance @ $2,024.65 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:52:34,325 [INFO] 👀 ETH on kraken @ $2,023.68 | Score: -0.47 (leaning bearish) | RSI:43 MACD:+0.7 Stoch:58 EMA:-0.5 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:52:56,852 [INFO] 👀 ETH on binance @ $2,024.65 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:52:56,852 [INFO] 👀 ETH on kraken @ $2,023.68 | Score: -0.47 (leaning bearish) | RSI:43 MACD:+0.7 Stoch:58 EMA:-0.5 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:53:19,503 [INFO] 👀 ETH on binance @ $2,024.65 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:53:19,503 [INFO] 👀 ETH on kraken @ $2,023.68 | Score: -0.47 (leaning bearish) | RSI:43 MACD:+0.7 Stoch:58 EMA:-0.5 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:53:42,117 [INFO] 👀 ETH on binance @ $2,024.65 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:53:42,118 [INFO] 👀 ETH on kraken @ $2,023.68 | Score: -0.47 (leaning bearish) | RSI:43 MACD:+0.7 Stoch:58 EMA:-0.5 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:54:04,670 [INFO] 👀 ETH on binance @ $2,024.65 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:54:04,670 [INFO] 👀 ETH on kraken @ $2,023.68 | Score: -0.47 (leaning bearish) | RSI:43 MACD:+0.7 Stoch:58 EMA:-0.5 OBV:confirmed_down VWAP:-0.4
+2026-03-30 16:54:27,656 [INFO] 👀 ETH on binance @ $2,024.65 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:54:27,656 [INFO] 👀 ETH on kraken @ $2,024.72 | Score: +0.48 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:58 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:54:50,557 [INFO] 👀 ETH on binance @ $2,024.65 | Score: +0.92 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.3 OBV:bearish_div VWAP:+0.5
+2026-03-30 16:54:50,557 [INFO] 👀 ETH on kraken @ $2,024.72 | Score: +0.48 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:58 EMA:-0.3 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:55:13,015 [INFO] 👀 ETH on binance @ $2,024.65 | Score: +0.48 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.2 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:55:13,015 [INFO] 👀 ETH on kraken @ $2,025.54 | Score: +0.67 (leaning bullish) | RSI:47 MACD:+0.7 Stoch:59 EMA:-0.2 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:55:35,364 [INFO] 👀 ETH on binance @ $2,024.65 | Score: +0.48 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.2 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:55:35,365 [INFO] 👀 ETH on kraken @ $2,025.36 | Score: +0.64 (leaning bullish) | RSI:47 MACD:+0.7 Stoch:59 EMA:-0.2 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:55:57,926 [INFO] 👀 ETH on binance @ $2,024.65 | Score: +0.48 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.2 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:55:57,926 [INFO] 👀 ETH on kraken @ $2,026.11 | Score: +0.76 (leaning bullish) | RSI:48 MACD:+0.7 Stoch:59 EMA:-0.1 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:56:20,561 [INFO] 👀 ETH on binance @ $2,024.65 | Score: +0.48 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.2 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:56:20,561 [INFO] 👀 ETH on kraken @ $2,026.09 | Score: +0.76 (leaning bullish) | RSI:48 MACD:+0.7 Stoch:59 EMA:-0.1 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:56:42,847 [INFO] 👀 ETH on binance @ $2,024.65 | Score: +0.48 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.2 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:56:42,847 [INFO] 👀 ETH on kraken @ $2,026.09 | Score: +0.76 (leaning bullish) | RSI:48 MACD:+0.7 Stoch:59 EMA:-0.1 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:57:05,485 [INFO] 👀 ETH on binance @ $2,024.65 | Score: +0.48 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.2 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:57:05,485 [INFO] 👀 ETH on kraken @ $2,026.09 | Score: +0.76 (leaning bullish) | RSI:48 MACD:+0.7 Stoch:59 EMA:-0.1 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:57:28,060 [INFO] 👀 ETH on binance @ $2,024.65 | Score: +0.48 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.2 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:57:28,060 [INFO] 👀 ETH on kraken @ $2,024.96 | Score: +0.58 (leaning bullish) | RSI:46 MACD:+0.7 Stoch:59 EMA:-0.2 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:57:50,529 [INFO] 👀 ETH on binance @ $2,024.65 | Score: +0.48 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.2 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:57:50,529 [INFO] 👀 ETH on kraken @ $2,024.96 | Score: +0.58 (leaning bullish) | RSI:46 MACD:+0.7 Stoch:59 EMA:-0.2 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:57:52,971 [INFO] 📊 Scan #160 | Open positions: 2 | Trades: 0 (W:0 L:0) | P&L: $+0.00
+2026-03-30 16:58:13,120 [INFO] 👀 ETH on binance @ $2,024.65 | Score: +0.48 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.2 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:58:13,121 [INFO] 👀 ETH on kraken @ $2,024.68 | Score: +0.53 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:58 EMA:-0.2 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:58:35,508 [INFO] 👀 ETH on binance @ $2,024.65 | Score: +0.48 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.2 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:58:35,508 [INFO] 👀 ETH on kraken @ $2,024.68 | Score: +0.53 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:58 EMA:-0.2 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:58:57,950 [INFO] 👀 ETH on binance @ $2,024.65 | Score: +0.48 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.2 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:58:57,950 [INFO] 👀 ETH on kraken @ $2,024.68 | Score: +0.53 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:58 EMA:-0.2 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:59:20,541 [INFO] 👀 ETH on binance @ $2,024.65 | Score: +0.48 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.2 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:59:20,541 [INFO] 👀 ETH on kraken @ $2,024.99 | Score: +0.58 (leaning bullish) | RSI:46 MACD:+0.7 Stoch:59 EMA:-0.2 OBV:bearish_div VWAP:-0.4
+2026-03-30 16:59:43,018 [INFO] 👀 ETH on binance @ $2,024.65 | Score: +0.48 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:59 EMA:-0.2 OBV:confirmed_down VWAP:+0.5
+2026-03-30 16:59:43,018 [INFO] 👀 ETH on kraken @ $2,024.51 | Score: +0.51 (leaning bullish) | RSI:45 MACD:+0.7 Stoch:58 EMA:-0.2 OBV:bearish_div VWAP:-0.4
+2026-03-30 17:00:05,647 [INFO] 👀 ETH on binance @ $2,024.65 | Score: +0.54 (leaning bullish) | RSI:45 MACD:+0.6 Stoch:59 EMA:-0.2 OBV:confirmed_down VWAP:+0.5
+2026-03-30 17:00:05,647 [INFO] 👀 ETH on kraken @ $2,024.51 | Score: +0.50 (leaning bullish) | RSI:45 MACD:+0.6 Stoch:58 EMA:-0.2 OBV:bearish_div VWAP:-0.4
+2026-03-30 17:00:28,187 [INFO] 👀 ETH on binance @ $2,023.17 | Score: -0.07 (leaning bearish) | RSI:42 MACD:+0.6 Stoch:58 EMA:-0.5 OBV:confirmed_down VWAP:+0.5
+2026-03-30 17:00:28,187 [INFO] 👀 ETH on kraken @ $2,022.56 | Score: -0.55 (leaning bearish) | RSI:42 MACD:+0.6 Stoch:57 EMA:-0.5 OBV:confirmed_down VWAP:-0.5
+2026-03-30 17:00:50,828 [INFO] 👀 ETH on binance @ $2,023.17 | Score: -0.07 (leaning bearish) | RSI:42 MACD:+0.6 Stoch:58 EMA:-0.5 OBV:confirmed_down VWAP:+0.5
+2026-03-30 17:00:50,828 [INFO] 👀 ETH on kraken @ $2,023.37 | Score: -0.43 (leaning bearish) | RSI:43 MACD:+0.6 Stoch:58 EMA:-0.4 OBV:confirmed_down VWAP:-0.4
+2026-03-30 17:01:13,338 [INFO] 👀 ETH on binance @ $2,023.17 | Score: -0.07 (leaning bearish) | RSI:42 MACD:+0.6 Stoch:58 EMA:-0.5 OBV:confirmed_down VWAP:+0.5
+2026-03-30 17:01:13,338 [INFO] 👀 ETH on kraken @ $2,023.37 | Score: -0.43 (leaning bearish) | RSI:43 MACD:+0.6 Stoch:58 EMA:-0.4 OBV:confirmed_down VWAP:-0.4
+2026-03-30 17:01:35,966 [INFO] 👀 ETH on binance @ $2,023.17 | Score: -0.07 (leaning bearish) | RSI:42 MACD:+0.6 Stoch:58 EMA:-0.5 OBV:confirmed_down VWAP:+0.5
+2026-03-30 17:01:35,966 [INFO] 👀 ETH on kraken @ $2,023.76 | Score: -0.37 (leaning bearish) | RSI:44 MACD:+0.6 Stoch:58 EMA:-0.4 OBV:confirmed_down VWAP:-0.4
+2026-03-30 17:01:58,547 [INFO] 👀 ETH on binance @ $2,022.94 | Score: -0.11 (leaning bearish) | RSI:41 MACD:+0.6 Stoch:57 EMA:-0.5 OBV:confirmed_down VWAP:+0.5
+2026-03-30 17:01:58,547 [INFO] 👀 ETH on kraken @ $2,023.76 | Score: -0.37 (leaning bearish) | RSI:44 MACD:+0.6 Stoch:58 EMA:-0.4 OBV:confirmed_down VWAP:-0.4
+2026-03-30 17:02:20,941 [INFO] 👀 ETH on binance @ $2,022.94 | Score: -0.11 (leaning bearish) | RSI:41 MACD:+0.6 Stoch:57 EMA:-0.5 OBV:confirmed_down VWAP:+0.5
+2026-03-30 17:02:20,941 [INFO] 👀 ETH on kraken @ $2,023.76 | Score: -0.37 (leaning bearish) | RSI:44 MACD:+0.6 Stoch:58 EMA:-0.4 OBV:confirmed_down VWAP:-0.4
+2026-03-30 17:02:43,814 [INFO] 👀 ETH on binance @ $2,022.98 | Score: -0.10 (leaning bearish) | RSI:41 MACD:+0.6 Stoch:57 EMA:-0.5 OBV:confirmed_down VWAP:+0.5
+2026-03-30 17:02:43,814 [INFO] 👀 ETH on kraken @ $2,022.99 | Score: -0.50 (leaning bearish) | RSI:42 MACD:+0.6 Stoch:57 EMA:-0.5 OBV:confirmed_down VWAP:-0.5
+2026-03-30 17:03:06,016 [INFO] 👀 ETH on binance @ $2,022.98 | Score: -0.10 (leaning bearish) | RSI:41 MACD:+0.6 Stoch:57 EMA:-0.5 OBV:confirmed_down VWAP:+0.5
+2026-03-30 17:03:06,017 [INFO] 👀 ETH on kraken @ $2,022.99 | Score: -0.50 (leaning bearish) | RSI:42 MACD:+0.6 Stoch:57 EMA:-0.5 OBV:confirmed_down VWAP:-0.5
+2026-03-30 17:03:28,618 [INFO] 👀 ETH on binance @ $2,022.98 | Score: -0.10 (leaning bearish) | RSI:41 MACD:+0.6 Stoch:57 EMA:-0.5 OBV:confirmed_down VWAP:+0.5
+2026-03-30 17:03:28,618 [INFO] 👀 ETH on kraken @ $2,023.07 | Score: -0.71 (leaning bearish) | RSI:43 MACD:+0.6 Stoch:57 EMA:-0.5 OBV:confirmed_down VWAP:-0.5
+2026-03-30 17:03:50,991 [INFO] 👀 ETH on binance @ $2,022.46 | Score: -0.19 (leaning bearish) | RSI:40 MACD:+0.6 Stoch:57 EMA:-0.5 OBV:confirmed_down VWAP:+0.6
+2026-03-30 17:03:50,992 [INFO] 👀 ETH on kraken @ $2,022.55 | Score: -0.80 (leaning bearish) | RSI:42 MACD:+0.6 Stoch:57 EMA:-0.5 OBV:confirmed_down VWAP:-0.5
+2026-03-30 17:04:13,486 [INFO] 👀 ETH on binance @ $2,022.80 | Score: -0.15 (leaning bearish) | RSI:41 MACD:+0.6 Stoch:57 EMA:-0.5 OBV:confirmed_down VWAP:+0.6
+2026-03-30 17:04:13,486 [INFO] 👀 ETH on kraken @ $2,022.55 | Score: -0.80 (leaning bearish) | RSI:42 MACD:+0.6 Stoch:57 EMA:-0.5 OBV:confirmed_down VWAP:-0.5
+2026-03-30 17:04:35,812 [INFO] 👀 ETH on binance @ $2,021.20 | Score: -0.49 (leaning bearish) | RSI:38 MACD:+0.5 Stoch:56 EMA:-0.6 OBV:confirmed_down VWAP:+0.6
+2026-03-30 17:04:35,812 [INFO] 👀 ETH on kraken @ $2,022.55 | Score: -0.80 (leaning bearish) | RSI:42 MACD:+0.6 Stoch:57 EMA:-0.5 OBV:confirmed_down VWAP:-0.5
+2026-03-30 17:04:58,401 [INFO] 👀 ETH on binance @ $2,021.20 | Score: -0.49 (leaning bearish) | RSI:38 MACD:+0.5 Stoch:56 EMA:-0.6 OBV:confirmed_down VWAP:+0.6
+2026-03-30 17:04:58,402 [INFO] 👀 ETH on kraken @ $2,022.55 | Score: -0.80 (leaning bearish) | RSI:42 MACD:+0.6 Stoch:57 EMA:-0.5 OBV:confirmed_down VWAP:-0.5
+2026-03-30 17:05:08,833 [INFO] 
+============================================================
+2026-03-30 17:05:08,834 [INFO]   SESSION SUMMARY
+2026-03-30 17:05:08,834 [INFO] ============================================================
+2026-03-30 17:05:08,834 [INFO] 
+  Open positions: 2
+2026-03-30 17:05:08,834 [INFO]     LONG BTC on binance @ $66,661.20
+2026-03-30 17:05:08,834 [INFO]     LONG SOL on binance @ $82.83
+2026-03-30 17:05:08,834 [INFO]   No completed trades this session.
+2026-03-30 17:05:08,834 [INFO] ============================================================
